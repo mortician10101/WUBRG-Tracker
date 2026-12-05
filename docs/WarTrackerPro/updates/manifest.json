@@ -1,10 +1,10 @@
 {
-  "version": "0.5.0",
+  "version": "0.6.0",
   "native": 1,
-  "url": "https://mortician10101.github.io/WUBRG-Tracker/WarTrackerPro/updates/wartracker-0.5.0.zip",
-  "sha256": "19fe5bbe6613ec0c01964b1f52f5301e357a129d45dd7336b0834cbcbfb7a91e",
-  "size": 2324773,
-  "notes": "Swipe between battle phases, printable cheat sheet (Share as text on phones), faster start with downloaded rules data, a recovery screen instead of a blank app, and backup files under Account & sync.",
-  "publishedAt": "2026-12-05T07:39:37.373Z",
-  "signature": "At5RCWGYxkpUlq0Nlvy+n+3nObQUAlbygZMDplIgVz6AA5Tg9frHNmzw01umvy/QYgrbCFMnyExnoshgUwL6Lg=="
+  "url": "https://mortician10101.github.io/WUBRG-Tracker/WarTrackerPro/updates/wartracker-0.6.0.zip",
+  "sha256": "1cf7ff8c55ab27f53616002b5da1e0fa68cd9c782eca8ca0b90038a10d35dfec",
+  "size": 2386056,
+  "notes": "Damage tables against standard targets, scan a share QR code from a photo, model counts for collection kits (the list builder keeps squads within your models), and a to-buy list for suggested lists.",
+  "publishedAt": "2026-12-05T18:38:34.969Z",
+  "signature": "AVwzA8vjGT+vqEKBTw9p1ST+coDj4NTcDjDIeIoz3+VXfSoh/umiVcFQQfGSoeWaSLyKMTQIN0r/WKhoyNx2XQ=="
 }
