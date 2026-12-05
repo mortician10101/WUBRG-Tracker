@@ -1,10 +1,10 @@
 {
-  "version": "0.6.0",
+  "version": "0.6.1",
   "native": 1,
-  "url": "https://mortician10101.github.io/WUBRG-Tracker/WarTrackerPro/updates/wartracker-0.6.0.zip",
-  "sha256": "1cf7ff8c55ab27f53616002b5da1e0fa68cd9c782eca8ca0b90038a10d35dfec",
-  "size": 2386056,
-  "notes": "Damage tables against standard targets, scan a share QR code from a photo, model counts for collection kits (the list builder keeps squads within your models), and a to-buy list for suggested lists.",
-  "publishedAt": "2026-12-05T18:38:34.969Z",
-  "signature": "AVwzA8vjGT+vqEKBTw9p1ST+coDj4NTcDjDIeIoz3+VXfSoh/umiVcFQQfGSoeWaSLyKMTQIN0r/WKhoyNx2XQ=="
+  "url": "https://mortician10101.github.io/WUBRG-Tracker/WarTrackerPro/updates/wartracker-0.6.1.zip",
+  "sha256": "2240475c2a9831ef465a6e3e13c2cda6b9487c8c17a7c42d6cfc381b326b9726",
+  "size": 2386302,
+  "notes": "Add units: categories fold open and shut, with Collapse all.",
+  "publishedAt": "2026-12-05T23:07:24.547Z",
+  "signature": "CUAFJGhso0BJiUNjixXMouuKjF0RA9+JF/UHFKXoDJjLTuZxMvqfexFhkgmrGPBHUSS0fJg+wE7VG4zj+WjsfQ=="
 }
