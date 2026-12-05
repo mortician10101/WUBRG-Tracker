@@ -1,10 +1,10 @@
 {
-  "version": "0.4.1",
+  "version": "0.4.2",
   "native": 1,
-  "url": "https://mortician10101.github.io/WUBRG-Tracker/WarTrackerPro/updates/wartracker-0.4.1.zip",
-  "sha256": "4181c543a09d0bb7aa0d5a66bfe2c4f0e613f7f1b31afa921ab13392d1238172",
-  "size": 2303500,
-  "notes": "First over-the-air update: no visible changes.",
-  "publishedAt": "2026-12-05T07:14:45.687Z",
-  "signature": "E9LgjEtqIhYYZR7RpyfgPE7VDPjWw3fDjLqv2dQqC6AFL+xRZ6IA5e8w1sznUiqwVlUvyzM2D8Injg62P/zNQg=="
+  "url": "https://mortician10101.github.io/WUBRG-Tracker/WarTrackerPro/updates/wartracker-0.4.2.zip",
+  "sha256": "7e2023f02b848669ca00c19dc1d9d92719114c2ca53b7500814fa581fe701c6d",
+  "size": 2307609,
+  "notes": "New: Armies > Build a list for me suggests legal lists from the models you own.",
+  "publishedAt": "2026-12-05T07:22:51.732Z",
+  "signature": "5xbeQN6ZWGgXPYcVXl6HmdHJfT6s60gTCY6+t2fdlGRGpiHbhCYZiyaO+j4ARnhdfxgLxt+sN+QtSynOL/AZDg=="
 }
