@@ -1,10 +1,10 @@
 {
-  "version": "0.4.2",
+  "version": "0.5.0",
   "native": 1,
-  "url": "https://mortician10101.github.io/WUBRG-Tracker/WarTrackerPro/updates/wartracker-0.4.2.zip",
-  "sha256": "7e2023f02b848669ca00c19dc1d9d92719114c2ca53b7500814fa581fe701c6d",
-  "size": 2307609,
-  "notes": "New: Armies > Build a list for me suggests legal lists from the models you own.",
-  "publishedAt": "2026-12-05T07:22:51.732Z",
-  "signature": "5xbeQN6ZWGgXPYcVXl6HmdHJfT6s60gTCY6+t2fdlGRGpiHbhCYZiyaO+j4ARnhdfxgLxt+sN+QtSynOL/AZDg=="
+  "url": "https://mortician10101.github.io/WUBRG-Tracker/WarTrackerPro/updates/wartracker-0.5.0.zip",
+  "sha256": "19fe5bbe6613ec0c01964b1f52f5301e357a129d45dd7336b0834cbcbfb7a91e",
+  "size": 2324773,
+  "notes": "Swipe between battle phases, printable cheat sheet (Share as text on phones), faster start with downloaded rules data, a recovery screen instead of a blank app, and backup files under Account & sync.",
+  "publishedAt": "2026-12-05T07:39:37.373Z",
+  "signature": "At5RCWGYxkpUlq0Nlvy+n+3nObQUAlbygZMDplIgVz6AA5Tg9frHNmzw01umvy/QYgrbCFMnyExnoshgUwL6Lg=="
 }
