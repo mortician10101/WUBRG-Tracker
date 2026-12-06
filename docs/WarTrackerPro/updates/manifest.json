@@ -1,10 +1,10 @@
 {
-  "version": "0.7.0",
+  "version": "0.7.1",
   "native": 1,
-  "url": "https://mortician10101.github.io/WUBRG-Tracker/WarTrackerPro/updates/wartracker-0.7.0.zip",
-  "sha256": "c38d336a9f1e6299df49d5b4de8be24a0fa19590fa9e2e5c690854fae318d910",
-  "size": 2392590,
-  "notes": "Settings page and What's new; Google sign-in stays signed in on Android; army list keeps your place; force disposition marks your detachments'; melee-first damage for units without guns; My armies reorder and cleaner banners; Armies grouped by faction; Collection multi-select filters and bigger prices.",
-  "publishedAt": "2026-12-06T07:11:30.501Z",
-  "signature": "AF2S+o0WMPX1oGgiED+tYVrv/ZaOmcIvHD9ZrIklUvt0gyFROO4Yq9ydp7vZ2SkAWoq7L0sLdN5XbxLiZdUffA=="
+  "url": "https://mortician10101.github.io/WUBRG-Tracker/WarTrackerPro/updates/wartracker-0.7.1.zip",
+  "sha256": "0a40e899193dc2fe6c802375bf88b8a72af33457f0ceae335f1cf48b3ef12d71",
+  "size": 2392980,
+  "notes": "Coming back from a datasheet returns you to that unit in the list.",
+  "publishedAt": "2026-12-06T07:41:20.823Z",
+  "signature": "8Sp0Fcj9gdb5632L/T+sVyDwm7dTgsu9dPZxpDemSswaYNp/TtIss5EgBjU+rzqUADpJ4nu274SlRRn/LTUS4g=="
 }
