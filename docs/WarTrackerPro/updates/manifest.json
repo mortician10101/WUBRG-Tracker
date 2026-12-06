@@ -1,10 +1,10 @@
 {
-  "version": "0.6.1",
+  "version": "0.7.0",
   "native": 1,
-  "url": "https://mortician10101.github.io/WUBRG-Tracker/WarTrackerPro/updates/wartracker-0.6.1.zip",
-  "sha256": "2240475c2a9831ef465a6e3e13c2cda6b9487c8c17a7c42d6cfc381b326b9726",
-  "size": 2386302,
-  "notes": "Add units: categories fold open and shut, with Collapse all.",
-  "publishedAt": "2026-12-05T23:07:24.547Z",
-  "signature": "CUAFJGhso0BJiUNjixXMouuKjF0RA9+JF/UHFKXoDJjLTuZxMvqfexFhkgmrGPBHUSS0fJg+wE7VG4zj+WjsfQ=="
+  "url": "https://mortician10101.github.io/WUBRG-Tracker/WarTrackerPro/updates/wartracker-0.7.0.zip",
+  "sha256": "c38d336a9f1e6299df49d5b4de8be24a0fa19590fa9e2e5c690854fae318d910",
+  "size": 2392590,
+  "notes": "Settings page and What's new; Google sign-in stays signed in on Android; army list keeps your place; force disposition marks your detachments'; melee-first damage for units without guns; My armies reorder and cleaner banners; Armies grouped by faction; Collection multi-select filters and bigger prices.",
+  "publishedAt": "2026-12-06T07:11:30.501Z",
+  "signature": "AF2S+o0WMPX1oGgiED+tYVrv/ZaOmcIvHD9ZrIklUvt0gyFROO4Yq9ydp7vZ2SkAWoq7L0sLdN5XbxLiZdUffA=="
 }
