@@ -1,10 +1,10 @@
 {
-  "version": "0.7.1",
+  "version": "0.8.0",
   "native": 1,
-  "url": "https://mortician10101.github.io/WUBRG-Tracker/WarTrackerPro/updates/wartracker-0.7.1.zip",
-  "sha256": "0a40e899193dc2fe6c802375bf88b8a72af33457f0ceae335f1cf48b3ef12d71",
-  "size": 2392980,
-  "notes": "Coming back from a datasheet returns you to that unit in the list.",
-  "publishedAt": "2026-12-06T07:41:20.823Z",
-  "signature": "8Sp0Fcj9gdb5632L/T+sVyDwm7dTgsu9dPZxpDemSswaYNp/TtIss5EgBjU+rzqUADpJ4nu274SlRRn/LTUS4g=="
+  "url": "https://mortician10101.github.io/WUBRG-Tracker/WarTrackerPro/updates/wartracker-0.8.0.zip",
+  "sha256": "92e4a91cc203a7262126e5a729887a3511bb7a3dd375121c60f1df1becdd8a8d",
+  "size": 2403641,
+  "notes": "New Graphite look (Classic in Settings), settings gear on every screen, Tools tab with a battle calculator.",
+  "publishedAt": "2026-12-07T04:43:14.498Z",
+  "signature": "GidkReiUIv3XwDVlOl4+b0FP525+OWXqgXYTTFgF0T2EZC9OcI1Qe3AUkjyfEEr+YnQfUTaxESHZCHWmWIugWg=="
 }
