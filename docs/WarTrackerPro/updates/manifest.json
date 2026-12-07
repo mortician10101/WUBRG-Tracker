@@ -1,10 +1,10 @@
 {
-  "version": "0.8.0",
+  "version": "0.9.0",
   "native": 1,
-  "url": "https://mortician10101.github.io/WUBRG-Tracker/WarTrackerPro/updates/wartracker-0.8.0.zip",
-  "sha256": "92e4a91cc203a7262126e5a729887a3511bb7a3dd375121c60f1df1becdd8a8d",
-  "size": 2403641,
-  "notes": "New Graphite look (Classic in Settings), settings gear on every screen, Tools tab with a battle calculator.",
-  "publishedAt": "2026-12-07T04:43:14.498Z",
-  "signature": "GidkReiUIv3XwDVlOl4+b0FP525+OWXqgXYTTFgF0T2EZC9OcI1Qe3AUkjyfEEr+YnQfUTaxESHZCHWmWIugWg=="
+  "url": "https://mortician10101.github.io/WUBRG-Tracker/WarTrackerPro/updates/wartracker-0.9.0.zip",
+  "sha256": "5c69705489bf3dd9fc94c2302abce33322c36948417f2621000c12860957ee17",
+  "size": 2427296,
+  "notes": "Mission and VP scorer on the Battle screen, game history, dice roller, charge odds, best targets, list comparison, tournament check, painting queue.",
+  "publishedAt": "2026-12-07T05:38:41.162Z",
+  "signature": "z6GPZpIcF4Vzf2onX8mMon8zopEar4av5HTlY+c336DV6zyQLh6YAOIej5y+2aUnBWG2loRc+sI+jCwEsnIk6Q=="
 }
