@@ -1,10 +1,10 @@
 {
-  "version": "0.10.0",
+  "version": "0.10.1",
   "native": 1,
-  "url": "https://mortician10101.github.io/WUBRG-Tracker/WarTrackerPro/updates/wartracker-0.10.0.zip",
-  "sha256": "9704730fd0d4f5589a9877fa5856190cc5f266e543784f8b5a6f0e07958026e9",
-  "size": 2429774,
-  "notes": "Wide screens and foldables: side rail and two panes, switching live when you fold. Google Sheet sync and backups now include game history, games in progress and all settings. Update every synced device.",
-  "publishedAt": "2026-12-07T05:50:56.737Z",
-  "signature": "joMm2wZmj1UNSi5Z0rg9D1kReNLvhUMgZABNy3gBuuOWQ4sRAIQPnlV2cGpgHLFp4y8QpmtbifeqBGKbbVhTeQ=="
+  "url": "https://mortician10101.github.io/WUBRG-Tracker/WarTrackerPro/updates/wartracker-0.10.1.zip",
+  "sha256": "5f862c5d972b40670fb521938abbeca8bc20572f2f5992b414584d3289357728",
+  "size": 2430870,
+  "notes": "No default favorites, a clearer favorite star, and a multi-select Unit types filter on faction datasheets.",
+  "publishedAt": "2026-12-08T02:00:19.135Z",
+  "signature": "lobjli57nkddXf5ujNRmjzxbgQOLBBKFJTKP78/Vv8m9xaKrJnduZt8glAwBCBc3GbmaoXdc2catdKyxqruQ3A=="
 }
