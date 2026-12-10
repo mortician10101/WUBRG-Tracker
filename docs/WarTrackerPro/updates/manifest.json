@@ -1,10 +1,10 @@
 {
-  "version": "0.10.1",
+  "version": "0.11.0",
   "native": 1,
-  "url": "https://mortician10101.github.io/WUBRG-Tracker/WarTrackerPro/updates/wartracker-0.10.1.zip",
-  "sha256": "5f862c5d972b40670fb521938abbeca8bc20572f2f5992b414584d3289357728",
-  "size": 2430870,
-  "notes": "No default favorites, a clearer favorite star, and a multi-select Unit types filter on faction datasheets.",
-  "publishedAt": "2026-12-08T02:00:19.135Z",
-  "signature": "lobjli57nkddXf5ujNRmjzxbgQOLBBKFJTKP78/Vv8m9xaKrJnduZt8glAwBCBc3GbmaoXdc2catdKyxqruQ3A=="
+  "url": "https://mortician10101.github.io/WUBRG-Tracker/WarTrackerPro/updates/wartracker-0.11.0.zip",
+  "sha256": "a8e9e141e2919a4e2637259ea3be58882980164d23ca6e950b3c765810c66b57",
+  "size": 2439329,
+  "notes": "",
+  "publishedAt": "2026-12-10T04:36:40.241Z",
+  "signature": "tTr53yiKoQvZVWKpg3iSa3Uwdb10UoS9Lgu/1tWlnu6BVgepJ9qql2dT5f8aFC6GeCieunIsRBmEEKAPS5pd1g=="
 }
